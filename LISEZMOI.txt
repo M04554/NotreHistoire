@@ -1,0 +1,5 @@
+Site « Galerie orbitale »
+
+Contenu : index.html + des fichiers .bin chiffrés (photos et textes).
+Mettez TOUS ces fichiers à la racine de votre dépôt GitHub, puis activez GitHub Pages (Settings > Pages > branche main, dossier / root).
+Le code d'accès est utilisé pour déchiffrer les photos dans le navigateur : sans lui, les fichiers .bin sont illisibles.
